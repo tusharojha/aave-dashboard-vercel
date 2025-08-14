@@ -1,0 +1,694 @@
+/* AAVE Official Brand Colors from Visual Identity Guidelines */
+:root {
+    /* Primary Purple Scale */
+    --aave-purple: #9896FF;
+    --aave-purple-light: #BCBBFF;
+    --aave-purple-lightest: #E2E0FF;
+    
+    /* Primary Gray Scale */
+    --aave-dark: #201D1D;
+    --aave-gray: #837E7E;
+    
+    /* Extended Color Palette */
+    --aave-blue: #1A88F8;
+    --aave-blue-light: #48ABFF;
+    --aave-blue-lightest: #A9E7FF;
+    --aave-blue-dark: #1C4886;
+    
+    --aave-green: #1F807B;
+    --aave-green-light: #63BBB6;
+    --aave-green-lightest: #9DEBE7;
+    
+    --aave-red: #F24900;
+    --aave-red-light: #FF8947;
+    --aave-red-lightest: #FFC693;
+    
+    --aave-yellow: #FFB800;
+    --aave-yellow-light: #FFD631;
+    --aave-yellow-lightest: #FFF7AE;
+    
+    /* System Colors */
+    --aave-white: #FFFFFF;
+    
+    /* Brand Gradients */
+    --gradient-purple: linear-gradient(135deg, #9896FF 0%, #BCBBFF 100%);
+    --gradient-purple-rich: linear-gradient(135deg, #9896FF 0%, #837E7E 100%);
+    
+    /* Shadows with Official Colors */
+    --shadow-light: 0 2px 4px rgba(152, 150, 255, 0.1);
+    --shadow-medium: 0 4px 12px rgba(152, 150, 255, 0.15);
+    --shadow-heavy: 0 8px 24px rgba(152, 150, 255, 0.2);
+}
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: var(--gradient-purple);
+    color: var(--aave-white);
+    line-height: 1.6;
+    min-height: 100vh;
+    font-weight: 400; /* Inter Regular for body text per brand guidelines */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Styles */
+.header {
+    text-align: left;
+    margin-bottom: 3rem;
+}
+
+.logo-section {
+    margin-bottom: 2rem;
+}
+
+.aave-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.aave-logo-img {
+    height: 40px;
+    width: auto;
+    filter: brightness(0) invert(1); /* Make SVG white */
+}
+
+.main-title {
+    font-size: 3.5rem;
+    font-weight: 600; /* Inter Semibold for headlines per brand guidelines */
+    color: var(--aave-white);
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+}
+
+.subtitle {
+    font-size: 1.125rem;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500; /* Inter Medium for subtitles */
+    margin-bottom: 1.5rem;
+    font-style: italic;
+}
+
+.last-updated {
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.7);
+    font-family: 'Roboto Mono', monospace;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.metric-selector label {
+    font-weight: 500;
+    margin-right: 0.5rem;
+    color: var(--aave-white);
+}
+
+.metric-selector select {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--aave-white);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.875rem;
+    backdrop-filter: blur(10px);
+}
+
+.metric-selector select:focus {
+    outline: none;
+    border-color: var(--aave-white);
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
+}
+
+.refresh-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.refresh-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--aave-white);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.875rem;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    transition: all 0.2s ease;
+}
+
+.refresh-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: var(--aave-white);
+}
+
+.refresh-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.scroll-to-aave-btn {
+    background: linear-gradient(135deg, var(--aave-purple) 0%, var(--aave-purple-light) 100%);
+    border: 1px solid var(--aave-purple);
+    color: var(--aave-white);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 8px rgba(152, 150, 255, 0.3);
+}
+
+.scroll-to-aave-btn:hover {
+    background: linear-gradient(135deg, var(--aave-purple-light) 0%, var(--aave-purple) 100%);
+    box-shadow: 0 4px 12px rgba(152, 150, 255, 0.4);
+    transform: translateY(-1px);
+}
+
+.auto-refresh {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--aave-white);
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.auto-refresh input[type="checkbox"] {
+    accent-color: var(--aave-white);
+}
+
+/* Table Styles */
+.table-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-heavy);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    flex: 1;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: transparent;
+}
+
+.comparison-table thead {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.comparison-table th {
+    padding: 1.25rem 1.5rem;
+    text-align: left;
+    font-weight: 500; /* Inter Medium for table headers */
+    color: var(--aave-white);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.comparison-table th:last-child {
+    text-align: right;
+}
+
+.comparison-table tbody tr {
+    transition: all 0.2s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.comparison-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.comparison-table tbody tr.aave-row {
+    background: rgba(152, 150, 255, 0.25);
+    border: 2px solid var(--aave-purple);
+    box-shadow: 0 0 0 1px rgba(152, 150, 255, 0.3);
+    position: relative;
+}
+
+.comparison-table tbody tr.aave-row:hover {
+    background: rgba(152, 150, 255, 0.35);
+    box-shadow: 0 0 0 2px rgba(152, 150, 255, 0.5);
+}
+.comparison-table td {
+    padding: 1.25rem 1.5rem;
+    color: var(--aave-white);
+    font-weight: 400;
+    vertical-align: middle;
+}
+
+.comparison-table td:last-child {
+    text-align: right;
+}
+
+.rank-cell {
+    font-weight: 600;
+    font-size: 1.125rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.name-cell {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.name-cell.aave {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 600;
+}
+
+.aave-mini-logo {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.aave-mini-logo-img {
+    width: 20px;
+    height: 20px;
+    filter: brightness(0) invert(1); /* Make SVG white */
+}
+
+.metric-cell {
+    font-family: 'Roboto Mono', monospace;
+    font-weight: 500;
+    font-size: 1.125rem;
+    color: var(--aave-white);
+}
+
+.location-cell {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Loading States */
+.loading-row td {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.loading-spinner {
+    width: 24px;
+    height: 24px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top: 2px solid var(--aave-white);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes pulse-highlight {
+    0% { 
+        background: rgba(152, 150, 255, 0.25);
+        box-shadow: 0 0 0 1px rgba(152, 150, 255, 0.3);
+    }
+    50% { 
+        background: rgba(152, 150, 255, 0.5);
+        box-shadow: 0 0 0 3px rgba(152, 150, 255, 0.6);
+    }
+    100% { 
+        background: rgba(152, 150, 255, 0.25);
+        box-shadow: 0 0 0 1px rgba(152, 150, 255, 0.3);
+    }
+}
+
+/* Data Sources */
+.data-sources {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.source-text {
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.source-text a {
+    color: var(--aave-white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.2s ease;
+}
+
+.source-text a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-content p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+.disclaimer small {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.75rem;
+    line-height: 1.4;
+}
+
+/* AAVE Highlight Section */
+.aave-highlight-section {
+    margin-bottom: 2rem;
+    background: rgba(152, 150, 255, 0.15);
+    border: 2px solid var(--aave-purple);
+    border-radius: 16px;
+    padding: 1.5rem;
+    backdrop-filter: blur(20px);
+    box-shadow: var(--shadow-heavy);
+}
+
+.aave-highlight-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--aave-white);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.aave-highlight-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.aave-metric-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.aave-metric-label {
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+}
+
+.aave-metric-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--aave-white);
+    font-family: 'Roboto Mono', monospace;
+}
+
+.aave-rank-badge {
+    display: inline-flex;
+    align-items: center;
+    background: var(--gradient-purple);
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--aave-white);
+    margin-left: 0.5rem;
+}
+
+/* Mobile-Optimized Table */
+.table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-table-controls {
+    display: none;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.mobile-scroll-hint {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.6);
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+/* Mobile Button Styles */
+.mobile-button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+}
+
+.mobile-button, 
+.scroll-to-aave-btn,
+.refresh-btn {
+    height: 48px;
+    min-height: 48px;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.auto-refresh {
+    height: 48px;
+    min-height: 48px;
+    padding: 0.75rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.auto-refresh:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: var(--aave-white);
+}
+
+/* Hide location column on mobile */
+.hide-on-mobile {
+    display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem 0.75rem;
+    }
+    
+    .main-title {
+        font-size: 2.5rem;
+        line-height: 1.1;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+    
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+    
+    .refresh-controls {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .aave-highlight-content {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+    
+    .aave-metric-card {
+        padding: 0.75rem;
+    }
+    
+    .aave-metric-value {
+        font-size: 1.25rem;
+    }
+    
+    .mobile-table-controls {
+        display: block;
+    }
+    
+    .table-container {
+        border-radius: 0;
+        margin: 0 -0.75rem;
+    }
+    
+    .table-wrapper {
+        border-radius: 0;
+    }
+    
+    .comparison-table {
+        min-width: 450px; /* Reduced width since we removed location column */
+    }
+    
+    .comparison-table th,
+    .comparison-table td {
+        padding: 0.875rem 0.75rem;
+        white-space: nowrap;
+    }
+    
+    .comparison-table th {
+        font-size: 0.75rem;
+        position: sticky;
+        top: 0;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        z-index: 10;
+    }
+    
+    .name-cell {
+        max-width: 200px; /* Increased since we have more space */
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    .metric-cell {
+        font-size: 0.875rem;
+        min-width: 90px;
+    }
+    
+    .rank-cell {
+        font-size: 1rem;
+        min-width: 50px;
+    }
+    
+    /* Hide location column on mobile */
+    .comparison-table th:last-child,
+    .comparison-table td:last-child {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0.75rem 0.5rem;
+    }
+    
+    .main-title {
+        font-size: 2rem;
+    }
+    
+    .aave-highlight-section {
+        padding: 1rem;
+        margin: 0 -0.5rem 1.5rem;
+        border-radius: 0;
+    }
+    
+    .aave-highlight-title {
+        font-size: 1.125rem;
+    }
+    
+    .aave-metric-value {
+        font-size: 1.125rem;
+    }
+    
+    .comparison-table {
+        min-width: 380px; /* Reduced since no location column */
+        font-size: 0.8rem;
+    }
+    
+    .comparison-table th,
+    .comparison-table td {
+        padding: 0.75rem 0.5rem;
+    }
+    
+    .name-cell {
+        max-width: 160px; /* Increased space without location */
+    }
+}
+
+@media (max-width: 360px) {
+    .main-title {
+        font-size: 1.75rem;
+    }
+    
+    .comparison-table {
+        min-width: 320px; /* Further reduced for smallest screens */
+        font-size: 0.75rem;
+    }
+    
+    .name-cell {
+        max-width: 140px;
+    }
+    
+    .metric-cell {
+        font-size: 0.8rem;
+    }
+}
